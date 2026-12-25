@@ -1,0 +1,17 @@
+## Interface: 16001
+## Title: NEXT! for FlareUI
+## Category: Quests
+## Notes: Target quest objectives from the FlareUI tracker with NEXT!.
+## Notes-deDE: Mit NEXT! Questziele direkt im FlareUI-Tracker auswählen.
+## Author: jackNine
+## Version: @project-version@
+## X-AddonGazette: 1
+## Dependencies: QuestTargets, NextConnect
+## OptionalDeps: FlareUI
+
+#@non-debug@
+# GazetteProvider.lua
+#@end-non-debug@
+Common.lua
+Adapter.lua
+Plugin.lua
